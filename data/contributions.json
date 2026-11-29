@@ -1,13 +1,8 @@
 {
   "username": "Pragyansh-mishra",
-  "updated": "2026-11-28T15:29:06.777152",
-  "total_days": 371,
+  "updated": "2026-11-29T15:31:13.634442",
+  "total_days": 365,
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "tooltip": ""
-    },
     {
       "date": "2025-11-30",
       "level": 1,
@@ -269,7 +264,7 @@
       "tooltip": ""
     },
     {
-      "date": "2025-11-24",
+      "date": "2026-11-29",
       "level": 0,
       "tooltip": ""
     },
@@ -534,11 +529,6 @@
       "tooltip": ""
     },
     {
-      "date": "2025-11-25",
-      "level": 0,
-      "tooltip": ""
-    },
-    {
       "date": "2025-12-02",
       "level": 0,
       "tooltip": ""
@@ -795,11 +785,6 @@
     },
     {
       "date": "2026-11-24",
-      "level": 1,
-      "tooltip": ""
-    },
-    {
-      "date": "2025-11-26",
       "level": 1,
       "tooltip": ""
     },
@@ -1064,11 +1049,6 @@
       "tooltip": ""
     },
     {
-      "date": "2025-11-27",
-      "level": 0,
-      "tooltip": ""
-    },
-    {
       "date": "2025-12-04",
       "level": 0,
       "tooltip": ""
@@ -1326,11 +1306,6 @@
     {
       "date": "2026-11-26",
       "level": 1,
-      "tooltip": ""
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
       "tooltip": ""
     },
     {
@@ -1594,11 +1569,6 @@
       "tooltip": ""
     },
     {
-      "date": "2025-11-29",
-      "level": 0,
-      "tooltip": ""
-    },
-    {
       "date": "2025-12-06",
       "level": 1,
       "tooltip": ""
@@ -1855,7 +1825,7 @@
     },
     {
       "date": "2026-11-28",
-      "level": 0,
+      "level": 1,
       "tooltip": ""
     }
   ]
