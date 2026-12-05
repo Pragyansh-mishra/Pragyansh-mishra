@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Not saying I'm the best at what I do I'm just saying that it's me versus whoever wanna lose.
 
 
