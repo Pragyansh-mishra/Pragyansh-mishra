@@ -10,7 +10,7 @@ Not saying I'm the best at what I do, I'm just saying that it's me versus whoeve
 ![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pragyansh-mishra&theme=react-dark&hide_border=true&area=true)
 ## 🟩 GitHub Contributions Calendar
 
-![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Pragyansh-mishra)
+![GitHub Contributions](https://ghchart.rshah.org/00D4AA/Pragyansh-mishra)
 
 ## 🌐 Socials
 
