@@ -11,6 +11,7 @@ Not saying I'm the best at what I do, I'm just saying that it's me versus whoeve
 ## 🟩 GitHub Contributions Calendar
 
 ![GitHub Contributions](https://ghchart.rshah.org/00D4AA/Pragyansh-mishra)
+![](./profile-3d-contrib/profile-green-animate.svg)
 
 ## 🌐 Socials
 
