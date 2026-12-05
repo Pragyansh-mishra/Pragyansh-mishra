@@ -7,7 +7,7 @@ Not saying I'm the best at what I do, I'm just saying that it's me versus whoeve
 
 ## 📈 GitHub Activity Graph
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Pragyansh-mishra&theme=react-dark&hide_border=true&area=true)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pragyansh-mishra&theme=react-dark&hide_border=true&area=true)
 
 ## 🌐 Socials
 
