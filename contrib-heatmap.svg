@@ -400,7 +400,7 @@
     <rect x="96" y="177"
           width="13" height="13"
           rx="3"
-          fill="#26a641"
+          fill="#006d32"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -1282,7 +1282,7 @@
     <rect x="249" y="177"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -1828,7 +1828,7 @@
     <rect x="351" y="126"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -1912,7 +1912,7 @@
     <rect x="368" y="109"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -3676,7 +3676,7 @@
     <rect x="674" y="109"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#26a641"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -3760,7 +3760,7 @@
     <rect x="691" y="92"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#26a641"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -3774,7 +3774,7 @@
     <rect x="691" y="109"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#26a641"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -3788,7 +3788,7 @@
     <rect x="691" y="126"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#26a641"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -3802,7 +3802,7 @@
     <rect x="691" y="143"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -3942,7 +3942,7 @@
     <rect x="725" y="75"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -4488,7 +4488,7 @@
     <rect x="810" y="143"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -4950,7 +4950,7 @@
     <rect x="895" y="109"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#006d32"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -4964,7 +4964,7 @@
     <rect x="895" y="126"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#26a641"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -4978,7 +4978,7 @@
     <rect x="895" y="143"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -4992,7 +4992,7 @@
     <rect x="895" y="160"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#26a641"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -5006,7 +5006,7 @@
     <rect x="895" y="177"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -5020,7 +5020,7 @@
     <rect x="912" y="75"
           width="13" height="13"
           rx="3"
-          fill="#39d353"
+          fill="#006d32"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -5062,7 +5062,7 @@
     <rect x="912" y="126"
           width="13" height="13"
           rx="3"
-          fill="#006d32"
+          fill="#0e4429"
           opacity="0">
 
         <animate attributeName="opacity"
@@ -5188,12 +5188,26 @@
     <rect x="929" y="160"
           width="13" height="13"
           rx="3"
-          fill="#26a641"
+          fill="#006d32"
           opacity="0">
 
         <animate attributeName="opacity"
                  from="0" to="1"
                  begin="1.375s"
+                 dur="0.35s"
+                 fill="freeze"/>
+    </rect>
+    
+
+    <rect x="929" y="177"
+          width="13" height="13"
+          rx="3"
+          fill="#39d353"
+          opacity="0">
+
+        <animate attributeName="opacity"
+                 from="0" to="1"
+                 begin="1.390s"
                  dur="0.35s"
                  fill="freeze"/>
     </rect>
