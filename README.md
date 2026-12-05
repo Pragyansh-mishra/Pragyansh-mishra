@@ -1,6 +1,6 @@
 # About Me:
 Not saying I'm the best at what I do I'm just saying that it's me versus whoever wanna lose.
-
+[(https://camo.githubusercontent.com/016e512a377faf4e845e51b6bfe18d0b20ec916542144c4905feb663b2d71f72/68747470733a2f2f726561646d652d747970696e672d7376672e6865726f6b756170702e636f6d3f666f6e743d466972612b436f6465267765696768743d3530302673697a653d32382670617573653d3130303026636f6c6f723d3030443441412663656e7465723d74727565267643656e7465723d747275652677696474683d343335266c696e65733d416d626974696f75732b4c6561726e65723b4f70656e2b536f757263652b456e74687573696173743b50726f626c656d2b536f6c7665723b546563682b4578706c6f726572)]
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pragyansh_mishra30) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/pragyansh-mishra-) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mishrapragyansh2005@gmail.com) 
 
@@ -11,8 +11,8 @@ Not saying I'm the best at what I do I'm just saying that it's me versus whoever
 ![](https://streak-stats.demolab.com/?user=Pragyansh-mishra&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Pragyansh-mishra&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-< !--## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pragyansh-mishra&theme=merko&no-frame=false&no-bg=false&margin-w=4)-->
+<!--## 🏆 GitHub Trophies -->
+<!--![](https://github-profile-trophy.vercel.app/?username=Pragyansh-mishra&theme=merko&no-frame=false&no-bg=false&margin-w=4)-->
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
